@@ -1,0 +1,4 @@
+google-generativeai
+pdfplumber
+PyPDF2
+python-dotenv

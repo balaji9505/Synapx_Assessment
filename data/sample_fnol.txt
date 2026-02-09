@@ -1,0 +1,30 @@
+FIRST NOTICE OF LOSS (FNOL)
+---------------------------
+CLAIM ID: CLM-88221
+DATE OF REPORT: 2026-02-09
+
+POLICY DETAILS:
+Policy Number: POL-99388271
+Policyholder: John Doe
+Effective Dates: 2025-01-01 to 2025-12-31
+
+INCIDENT DETAILS:
+Date: 2026-02-05
+Time: 14:30
+Location: 123 Maple Street, Springfield
+Description: I was driving straight through the intersection when another car turned left in front of me. I couldn't stop in time and hit their rear passenger side. The other driver looked like they were staged and the situation felt inconsistent with normal traffic flow.
+
+INVOLVED PARTIES:
+Claimant: John Doe
+Third Parties: Jane Smith (Driver of Volvo XC60)
+Contact: 555-0199 / john.doe@email.com
+
+ASSET DETAILS:
+Type: 2022 Toyota Camry
+Plate: ABC-1234
+Estimated Damage: $12,500
+
+OTHER:
+Claim Type: collision
+Attachments: dashcam_footage.mp4, police_report.pdf
+Initial Estimate: $12,500
